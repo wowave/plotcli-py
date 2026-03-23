@@ -1,10 +1,10 @@
 [project]
-name = "plotcli"
+name = "plotcli-py"
 version = "0.1.0"
 description = "Terminal plotting using Unicode Braille/Block/ASCII. Zero dependencies. Pipe data, plot math functions, read CSV -- all from the CLI."
 requires-python = ">=3.8"
 dependencies = []
-license = "LGPL-3.0-only"
+license = "MIT"
 readme = "README.md"
 keywords = ["terminal", "plot", "cli", "braille", "unicode", "chart", "graph", "visualization"]
 classifiers = [
@@ -17,8 +17,8 @@ classifiers = [
 ]
 
 [project.urls]
-Homepage = "https://github.com/punkpeye/plotcli"
-Repository = "https://github.com/punkpeye/plotcli"
+Homepage = "https://github.com/wowave/plotcli-py"
+Repository = "https://github.com/wowave/plotcli-py"
 
 [project.scripts]
 plotcli = "plotcli:main"
@@ -26,3 +26,6 @@ plotcli = "plotcli:main"
 [build-system]
 requires = ["hatchling"]
 build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["."]
