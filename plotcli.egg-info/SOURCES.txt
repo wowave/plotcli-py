@@ -1,0 +1,7 @@
+plotcli.py
+setup.py
+plotcli.egg-info/PKG-INFO
+plotcli.egg-info/SOURCES.txt
+plotcli.egg-info/dependency_links.txt
+plotcli.egg-info/entry_points.txt
+plotcli.egg-info/top_level.txt
